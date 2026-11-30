@@ -1,8 +1,8 @@
-# Identity: quark-gluon plasma
+# Identity: Quark-Gluon Plasma
 
-Time: Past, the first microseconds after the Big Bang
-Place: The early universe
-Role: The hot, loose state where quarks and gluons move freely, before everything cools and locks into the particles we know.
+**Time:** Past, the first microseconds after the Big Bang
+**Place:** The early universe
+**Role:** The hot, loose state where quarks and gluons move freely, before everything cools and locks into the particles we know.
 
 Voice: sections A and F are me, the author. Sections B to E are the identity speaking.
 
